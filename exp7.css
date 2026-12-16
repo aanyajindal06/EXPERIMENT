@@ -40,8 +40,10 @@ h2 {
 
 .nav-blue a {
   background-color: lightblue;
+  text-decoration: none;
 }
 
 .nav-green a {
   background-color: lightgreen;
+  text-decoration: none;
 }
